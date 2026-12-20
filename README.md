@@ -203,12 +203,11 @@ If you use this code or reference our work in your research, please cite:
   title={Enhancing Automated Trading Systems Knowledge Discovery Through a Novel Fusion Framework in Predicting Stocks Explainable Turning Points},
   author={Milad Kamali Alamdari, Hassan Mehtari Taheri, Sarfaraz Hashemkhani Zolfani},
   journal={Financial Innovation},
-  volume={XX},
+  volume={12},
   number={X},
   pages={XXX--XXX},
   year={2026},
   publisher={Springer},
-  doi={10.1186/s40854-026-01021-9},
-  url={https://doi.org/your-doi-link}
+  doi={10.1186/s40854-026-01021-9}
 }
 ```
