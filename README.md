@@ -199,7 +199,7 @@ If you use this code or reference our work in your research, please cite:
   pages={XXX--XXX},
   year={2026},
   publisher={Springer},
-  doi={10.xxxx/xxxxxx},
+  doi={10.1186/s40854-026-01021-9},
   url={https://doi.org/your-doi-link}
 }
 ```
