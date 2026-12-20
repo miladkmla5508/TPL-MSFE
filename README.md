@@ -1,7 +1,7 @@
 # Enhancing Automated Trading Systems Knowledge Discovery Through a Novel Fusion Framework in Predicting Stocks Explainable Turning Points
 
 [![Journal](https://img.shields.io/badge/Published%20in-Financial%20Innovation-1f4fd8?style=flat-square)](https://doi.org/your-doi-link)
-[![DOI](https://img.shields.io/badge/DOI-10.1186%2Fs40854-026-01021-9-ff6f00?style=flat-square)](https://doi.org/your-doi-link)
+[![DOI](https://img.shields.io/badge/[DOI-10.1186%2Fs40854-026-01021-9-ff6f00](https://doi.org/10.1186/s40854-026-01000-0)?style=flat-square)](https://doi.org/your-doi-link)
 [![License](https://img.shields.io/badge/License-MIT-2ea44f?style=flat-square)](LICENSE)
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?logo=python&logoColor=white&style=flat-square)](https://www.python.org/)
