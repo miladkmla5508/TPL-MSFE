@@ -35,6 +35,10 @@ A novel explainable machine learning-based stock trading system that combines **
 
 This repository implements an advanced trading system designed to address the fundamental challenge of "Buy Low, Sell High" in stock market trading. By fusing investor trading principles with adaptive feature engineering, the system provides timely, reliable, and substantially profitable Entry/Exit signals.
 
+<p align="center">
+  <img src="" width="500" alt="Image">
+</p>
+
 **Key Innovation**: 
 
 - Information fusion framework combining TPL and MSFE for enhanced trading knowledge discovery
@@ -53,6 +57,9 @@ This repository implements an advanced trading system designed to address the fu
 - 📈 **Comprehensive Testing**: Validated on 30 NYSE100 stocks from 2012-2023
 - 💰 **Two-Sided Trading**: Greedy Long/Short strategy maximizing both buy and sell opportunities
 
+<p align="center">
+  <img src="" width="500" alt="Image">
+</p>
 
 ## 📥 Replication Package
 
