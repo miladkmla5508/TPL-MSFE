@@ -154,7 +154,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ### MIT License Summary
 
 ```
-Copyright (c) 2024 [Your Name/Organization]
+Copyright (c) 2024
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
