@@ -36,7 +36,7 @@ A novel explainable machine learning-based stock trading system that combines **
 This repository implements an advanced trading system designed to address the fundamental challenge of "Buy Low, Sell High" in stock market trading. By fusing investor trading principles with adaptive feature engineering, the system provides timely, reliable, and substantially profitable Entry/Exit signals.
 
 <p align="center">
-  <img src="" width="500" alt="Image">
+  <img src="https://media.springernature.com/full/springer-static/image/art%3A10.1186%2Fs40854-026-01000-0/MediaObjects/40854_2026_1000_Fig1_HTML.png?as=webp" width="500" alt="Image">
 </p>
 
 **Key Innovation**: 
